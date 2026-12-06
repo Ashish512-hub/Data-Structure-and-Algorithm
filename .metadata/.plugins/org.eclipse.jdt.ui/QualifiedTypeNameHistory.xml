@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="demos.Queue"/>
+    <fullyQualifiedTypeName name="demos.Stack"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="java.lang.Math"/>
+    <fullyQualifiedTypeName name="demos.LinkedListMain.LinkedList"/>
+    <fullyQualifiedTypeName name="demos.Node"/>
+    <fullyQualifiedTypeName name="javax.swing.text.Position"/>
+    <fullyQualifiedTypeName name="java.awt.SystemColor"/>
+    <fullyQualifiedTypeName name="demos.DoublyLinkedList.Node"/>
+    <fullyQualifiedTypeName name="demos.DoublyLinkedList"/>
+    <fullyQualifiedTypeName name="demos.StackUsingLinked"/>
+    <fullyQualifiedTypeName name="demos.stackLinked"/>
+    <fullyQualifiedTypeName name="demos.QueueLinked"/>
+    <fullyQualifiedTypeName name="demos.CircularLinked"/>
+    <fullyQualifiedTypeName name="demos.DoubleLink"/>
+    <fullyQualifiedTypeName name="demos.DoubleLinked"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="java.lang.StringBuilder"/>
+    <fullyQualifiedTypeName name="java.lang.Character"/>
+    <fullyQualifiedTypeName name="java.lang.ArrayStoreException"/>
+    <fullyQualifiedTypeName name="demos.Linked"/>
+    <fullyQualifiedTypeName name="demos.CircularList"/>
+    <fullyQualifiedTypeName name="demos.ReverseString"/>
+    <fullyQualifiedTypeName name="demos.SumOfArray"/>
+    <fullyQualifiedTypeName name="demos.BinarySearch"/>
+    <fullyQualifiedTypeName name="demos.BSearch"/>
+    <fullyQualifiedTypeName name="demos.LinkedList"/>
+    <fullyQualifiedTypeName name="demos.BinaryTree"/>
+    <fullyQualifiedTypeName name="java.util.Currency"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.HashSet"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="demos.GraphCity"/>
+    <fullyQualifiedTypeName name="java.util.Map"/>
+    <fullyQualifiedTypeName name="java.util.HashMap"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="demos.example.NGreaterElement"/>
+    <fullyQualifiedTypeName name="java.lang.Integer"/>
+    <fullyQualifiedTypeName name="java.util.Stack"/>
+    <fullyQualifiedTypeName name="java.util.Deque"/>
+    <fullyQualifiedTypeName name="java.util.ArrayDeque"/>
+</qualifiedTypeNameHistroy>
